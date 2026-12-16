@@ -1,0 +1,49 @@
+{
+  "username": "RohanAidy",
+  "name": "Rohan",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Web developer",
+    "Python & Django",
+    "AI chatbots"
+  ],
+  "chips": [
+    "@RohanAidy",
+    "built with Claude"
+  ],
+  "headlines": [
+    "I build web apps and small AI tools.",
+    "Projects: E-commerce, django-todo-list, Thinley-ai-chatbot.",
+    "Learning by shipping one project at a time."
+  ],
+  "about": "I build web projects with Python, Django and CSS, and I'm exploring AI chatbots. My repos are small, practical projects: an e-commerce site, a task manager and a chatbot.",
+  "now": "building and learning in public.",
+  "links": [
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "RohanAidy",
+      "url": "https://github.com/RohanAidy"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "E-commerce",
+      "description": "A responsive e-commerce website built using modern web technologies.",
+      "language": "CSS",
+      "language_color": "#663399"
+    },
+    {
+      "repo": "django-todo-list",
+      "description": "A simple task management app built with Django and Python.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Thinley-ai-chatbot",
+      "description": "An AI chatbot project."
+    }
+  ],
+  "tools": []
+}
